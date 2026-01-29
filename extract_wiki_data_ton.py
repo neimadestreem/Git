@@ -21,6 +21,8 @@ def fetch_wiki_data():
             hamlets.append({"Nom": name, "Description": description})
 
     # Extract dates and events
+
+    
     dates_events = []
     for paragraph in soup.find_all('p'):
         text = paragraph.text
